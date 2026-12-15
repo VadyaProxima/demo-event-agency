@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Контакты 1987 Masters — телефон, email и форма заявки." />
+  <title>Контакты — 1987 Masters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">1987 <span>Masters</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="services.html">Услуги</a>
+        <a href="cases.html">Кейсы</a>
+        <a href="equipment.html">Прокат</a>
+        <a href="packages.html">Пакеты</a>
+        <a href="partnership.html">Партнёрам</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="Мобильная навигация">
+      <a href="services.html">Услуги</a>
+      <a href="cases.html">Кейсы</a>
+      <a href="equipment.html">Прокат</a>
+      <a href="packages.html">Пакеты</a>
+      <a href="partnership.html">Партнёрам</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </div>
+
+  <main id="main" class="site-main">
+    <section class="page-hero">
+      <div class="container page-hero__grid">
+        <div>
+          <p class="eyebrow">Контакты</p>
+          <h1 class="h1 page-hero__title">Давайте обсудим событие</h1>
+        </div>
+        <p class="page-hero__aside">Ответим в рабочее время. Для срочных запросов удобнее звонок или мессенджер.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container contact-split">
+        <div class="reveal">
+          <dl class="contact-details">
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+74951208787">+7 (495) 120-87-87</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@1987masters.ru">hello@1987masters.ru</a></dd>
+            </div>
+            <div>
+              <dt>Мессенджеры</dt>
+              <dd>
+                <div class="socials" style="margin-top: 0.5rem;">
+                  <a href="#">Telegram</a>
+                  <a href="#">WhatsApp</a>
+                </div>
+              </dd>
+            </div>
+            <div>
+              <dt>Соцсети</dt>
+              <dd>
+                <div class="socials" style="margin-top: 0.5rem;">
+                  <a href="#">VK</a>
+                  <a href="#">Instagram</a>
+                  <a href="#">YouTube</a>
+                </div>
+              </dd>
+            </div>
+            <div>
+              <dt>Адрес</dt>
+              <dd>Москва, ул. Нижняя Сыромятническая, 10с3<br /><span class="text-sm muted">Демонстрационный адрес</span></dd>
+            </div>
+            <div>
+              <dt>Режим</dt>
+              <dd>Пн–Пт · 10:00–19:00</dd>
+            </div>
+          </dl>
+          <div class="contacts-map-placeholder" style="margin-top: 2rem;">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 0.5rem;">Карта</p>
+              <p>Здесь будет интерактивная карта. В прототипе — визуальный placeholder локации офиса.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <h2 class="h3" style="margin-bottom: 1.25rem;">Форма обратной связи</h2>
+          <form class="form" data-form="contact" novalidate>
+            <div class="form-row form-row--2">
+              <div class="field">
+                <label class="field__label" for="contact-name">Имя</label>
+                <input class="field__input" id="contact-name" name="name" type="text" required autocomplete="name" />
+                <span class="field__error"></span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="contact-phone">Телефон</label>
+                <input class="field__input" id="contact-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+7" />
+                <span class="field__error"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="contact-email">Email</label>
+              <input class="field__input" id="contact-email" name="email" type="email" required autocomplete="email" />
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="contact-interest">Тема обращения</label>
+              <select class="field__select" id="contact-interest" name="interest" required>
+                <option value="">Выберите тему</option>
+              </select>
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="contact-message">Сообщение</label>
+              <textarea class="field__textarea" id="contact-message" name="message" required placeholder="Дата, формат, число гостей, бюджет или состав аренды"></textarea>
+              <span class="field__error"></span>
+            </div>
+            <button class="btn btn--primary btn--full" type="submit">Отправить заявку</button>
+            <p class="text-xs muted">Демонстрационная форма без backend: заявка не уходит на сервер.</p>
+          </form>
+          <div class="form-success" role="status">
+            <div class="form-success__icon" aria-hidden="true">✓</div>
+            <h3 class="h3">Спасибо! Заявка принята</h3>
+            <p class="muted">В боевой версии здесь будет отправка в CRM / email. Для демонстрации прототипа считаем обращение успешным.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">1987 <span>Masters</span></a>
+        <p>Event production и прокат оборудования. Демонстрационный прототип.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Навигация</h3>
+        <a href="services.html">Услуги</a>
+        <a href="cases.html">Кейсы</a>
+        <a href="equipment.html">Прокат</a>
+        <a href="packages.html">Пакеты</a>
+      </div>
+      <div class="footer-col">
+        <h3>Компания</h3>
+        <a href="about.html">О нас</a>
+        <a href="partnership.html">Партнёрам</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+      <div class="footer-col">
+        <h3>Связь</h3>
+        <p><a href="tel:+74951208787">+7 (495) 120-87-87</a></p>
+        <p><a href="mailto:hello@1987masters.ru">hello@1987masters.ru</a></p>
+        <p>Москва</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 1987 Masters · Demo</span>
+      <span>Все материалы демонстрационные</span>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

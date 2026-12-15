@@ -1,0 +1,72 @@
+:root {
+  /* Brand */
+  --color-bg: #14161a;
+  --color-bg-elevated: #1a1c20;
+  --color-bg-soft: #22252b;
+  --color-surface: #1e2127;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-strong: rgba(255, 255, 255, 0.18);
+
+  --color-text: #f4f4f2;
+  --color-text-muted: #9a9da6;
+  --color-text-subtle: #6b6e76;
+
+  --color-accent: #f0246d;
+  --color-accent-hover: #ff4d8a;
+  --color-accent-soft: rgba(240, 36, 109, 0.14);
+  --color-accent-deep: #c01a56;
+
+  --color-success: #3ecf8e;
+  --color-error: #ff5c5c;
+  --color-white: #ffffff;
+  --color-black: #0b0c0e;
+
+  /* Typography */
+  --font-display: "Syne", "Arial Narrow", sans-serif;
+  --font-body: "Manrope", "Segoe UI", sans-serif;
+
+  --fs-hero: clamp(1.9rem, 1.1rem + 4.2vw, 6.5rem);
+  --fs-h1: clamp(1.85rem, 1.05rem + 3.4vw, 4rem);
+  --fs-h2: clamp(1.45rem, 0.95rem + 2.2vw, 2.75rem);
+  --fs-h3: clamp(1.15rem, 1rem + 0.8vw, 1.6rem);
+  --fs-lead: clamp(1.05rem, 1.4vw, 1.25rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+
+  --lh-tight: 1.08;
+  --lh-snug: 1.2;
+  --lh-body: 1.65;
+
+  --tracking-wide: 0.12em;
+  --tracking-nav: 0.14em;
+  --tracking-hero: 0.06em;
+
+  /* Layout */
+  --container: 1280px;
+  --container-wide: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-y: clamp(4.5rem, 10vw, 8rem);
+  --header-h: 4.5rem;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+  --dur: 320ms;
+  --dur-slow: 700ms;
+
+  /* Shadows */
+  --shadow-soft: 0 20px 50px rgba(0, 0, 0, 0.35);
+  --shadow-accent: 0 12px 40px rgba(240, 36, 109, 0.28);
+
+  /* Z-index */
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}

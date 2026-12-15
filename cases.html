@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Кейсы 1987 Masters — портфолио реализованных мероприятий." />
+  <title>Кейсы — 1987 Masters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">1987 <span>Masters</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="services.html">Услуги</a>
+        <a href="cases.html">Кейсы</a>
+        <a href="equipment.html">Прокат</a>
+        <a href="packages.html">Пакеты</a>
+        <a href="partnership.html">Партнёрам</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="Мобильная навигация">
+      <a href="services.html">Услуги</a>
+      <a href="cases.html">Кейсы</a>
+      <a href="equipment.html">Прокат</a>
+      <a href="packages.html">Пакеты</a>
+      <a href="partnership.html">Партнёрам</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </div>
+
+  <main id="main" class="site-main">
+    <section class="page-hero">
+      <div class="container page-hero__grid">
+        <div>
+          <p class="eyebrow">Портфолио</p>
+          <h1 class="h1 page-hero__title">Проекты, которые задают тон</h1>
+        </div>
+        <p class="page-hero__aside">Фильтруйте по типу события и откройте кейс, чтобы увидеть концепцию и галерею.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="filter-bar" id="cases-filters" role="tablist" aria-label="Фильтр кейсов">
+          <button type="button" class="filter-btn is-active" data-filter="all">Все</button>
+          <button type="button" class="filter-btn" data-filter="weddings">Свадьбы</button>
+          <button type="button" class="filter-btn" data-filter="corporate">Корпоративы</button>
+          <button type="button" class="filter-btn" data-filter="birthdays">Дни рождения</button>
+          <button type="button" class="filter-btn" data-filter="festivals">Фестивали</button>
+          <button type="button" class="filter-btn" data-filter="private">Частные</button>
+        </div>
+        <div class="cases-grid" id="cases-grid"></div>
+        <div class="empty-state" id="cases-empty">По этому фильтру пока нет проектов.</div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band__inner">
+        <div>
+          <p class="eyebrow">Ваш проект</p>
+          <h2 class="h2">Соберём событие в том же стандарте</h2>
+        </div>
+        <a class="btn btn--primary" href="contacts.html">Обсудить задачу</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">1987 <span>Masters</span></a>
+        <p>Event production и прокат оборудования. Демонстрационный прототип.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Навигация</h3>
+        <a href="services.html">Услуги</a>
+        <a href="cases.html">Кейсы</a>
+        <a href="equipment.html">Прокат</a>
+        <a href="packages.html">Пакеты</a>
+      </div>
+      <div class="footer-col">
+        <h3>Компания</h3>
+        <a href="about.html">О нас</a>
+        <a href="partnership.html">Партнёрам</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+      <div class="footer-col">
+        <h3>Связь</h3>
+        <p><a href="tel:+74951208787">+7 (495) 120-87-87</a></p>
+        <p><a href="mailto:hello@1987masters.ru">hello@1987masters.ru</a></p>
+        <p>Москва</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 1987 Masters · Demo</span>
+      <span>Все материалы демонстрационные</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-title">
+    <div class="modal__backdrop"></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" aria-label="Закрыть">✕</button>
+      <div class="modal__media">
+        <img id="case-modal-media" src="" alt="" />
+      </div>
+      <div class="modal__body">
+        <div class="modal__meta" id="case-modal-meta"></div>
+        <h2 class="h2" id="case-modal-title"></h2>
+        <p class="muted" id="case-modal-text"></p>
+        <div class="modal__gallery" id="case-modal-gallery"></div>
+        <a class="btn btn--primary" id="case-modal-cta" href="contacts.html">Обсудить похожий проект</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
